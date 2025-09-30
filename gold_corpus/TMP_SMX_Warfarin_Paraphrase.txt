@@ -1,0 +1,4 @@
+Title: TMP-SMX and Warfarin (Paraphrased)
+Summary:
+  - TMP-SMX increases warfarin effect via metabolism interference.
+  - Avoid co-prescription when alternatives exist; otherwise increase INR monitoring and consider lower warfarin dose during therapy and a few days after.

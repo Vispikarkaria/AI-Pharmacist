@@ -1,0 +1,4 @@
+Title: NSAIDs in CKD (Paraphrased)
+Points:
+  - In chronic kidney disease, routine systemic NSAID use is discouraged due to risk of worsening renal function and fluid retention.
+  - Prefer acetaminophen for analgesia; if NSAID unavoidable, use minimal effective dose for short duration and monitor renal function.

@@ -1,0 +1,5 @@
+Title: Warfarin Drug Interactions (Paraphrased)
+Notes:
+  - Warfarin is susceptible to interactions that raise INR and bleeding risk.
+  - Trimethoprim-sulfamethoxazole (TMP-SMX) can inhibit warfarin metabolism and increase anticoagulant effect.
+  - Co-administration: avoid if possible; otherwise, close INR monitoring and consider warfarin dose reduction.

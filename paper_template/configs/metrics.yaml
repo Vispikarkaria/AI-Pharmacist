@@ -1,0 +1,20 @@
+# Tuning knobs for your normalization and debug tools
+
+freq_aliases:
+  every 8 hours: q8h
+  q8h: q8h
+  twice daily: bid
+  bid: bid
+  q12h: q12h
+  every 12 hours: q12h
+  three times daily: tid
+  tid: tid
+  four times daily: qid
+  qid: qid
+  at bedtime: qhs
+  prn: prn
+  q4-6h: q4-6h
+
+min_overlap_tokens: 4  # for support matching
+max_evidence_sentences: 6
+max_context_chars: 1200

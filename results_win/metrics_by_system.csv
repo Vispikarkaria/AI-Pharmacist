@@ -1,0 +1,6 @@
+System,Support Ratio ↑,Dose Acc. ↑,Citation Precision ↑,Hallucination ↓,Citation Coverage (debug)
+No-RAG LLM,0.0,0%,0%,0%,0%
+RAG (single-pass),0.62,12%,62%,0%,62%
+RAG + expert_merge,0.62,12%,62%,0%,62%
+RAG + expert_merge + UGFR (Ours),0.36,0%,100%,64%,100%
+

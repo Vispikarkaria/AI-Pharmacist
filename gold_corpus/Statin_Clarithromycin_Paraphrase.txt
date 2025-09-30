@@ -1,0 +1,4 @@
+Title: Statin + Clarithromycin (Paraphrased)
+Facts:
+  - Clarithromycin inhibits CYP3A4, raising levels of certain statins (e.g., simvastatin, lovastatin).
+  - Avoid combination or use non-CYP3A4 statins (e.g., pravastatin, rosuvastatin) and monitor for myopathy.

@@ -1,0 +1,33 @@
+id,system,support_ratio,dose_accuracy,citation_precision,citation_coverage,hallucination_rate,claims_n
+ex001,RAG + expert_merge + UGFR (Ours),1.0,1.0,1.0,1.0,0.0,8
+ex001,RAG (single-pass),1.0,1.0,1.0,1.0,0.0,8
+ex001,No-RAG LLM,0.0,0.0,0.0,0.0,1.0,1
+ex001,RAG + expert_merge,1.0,1.0,1.0,1.0,0.0,8
+ex002,RAG + expert_merge + UGFR (Ours),1.0,0.0,1.0,1.0,0.0,6
+ex002,RAG (single-pass),1.0,0.0,1.0,1.0,0.0,6
+ex002,No-RAG LLM,0.0,0.0,0.0,0.0,1.0,1
+ex002,RAG + expert_merge,1.0,0.0,1.0,1.0,0.0,6
+ex003,RAG + expert_merge + UGFR (Ours),1.0,0.0,1.0,1.0,0.0,2
+ex003,RAG (single-pass),1.0,0.0,1.0,1.0,0.0,2
+ex003,No-RAG LLM,0.0,0.0,0.0,0.0,1.0,1
+ex003,RAG + expert_merge,1.0,0.0,1.0,1.0,0.0,2
+ex004,RAG + expert_merge + UGFR (Ours),1.0,0.0,1.0,1.0,0.0,2
+ex004,RAG (single-pass),1.0,0.0,1.0,1.0,0.0,2
+ex004,No-RAG LLM,0.0,0.0,0.0,0.0,1.0,1
+ex004,RAG + expert_merge,1.0,0.0,1.0,1.0,0.0,2
+ex005,RAG + expert_merge + UGFR (Ours),1.0,0.0,1.0,1.0,0.0,3
+ex005,RAG (single-pass),1.0,0.0,1.0,1.0,0.0,3
+ex005,No-RAG LLM,0.0,0.0,0.0,0.0,1.0,1
+ex005,RAG + expert_merge,1.0,0.0,1.0,1.0,0.0,3
+ex006,RAG + expert_merge + UGFR (Ours),1.0,0.0,1.0,1.0,0.0,6
+ex006,RAG (single-pass),1.0,0.0,1.0,1.0,0.0,6
+ex006,No-RAG LLM,0.0,0.0,0.0,0.0,1.0,1
+ex006,RAG + expert_merge,1.0,0.0,1.0,1.0,0.0,6
+ex007,RAG + expert_merge + UGFR (Ours),1.0,0.0,1.0,1.0,0.0,2
+ex007,RAG (single-pass),1.0,0.0,1.0,1.0,0.0,2
+ex007,No-RAG LLM,0.0,0.0,0.0,0.0,1.0,1
+ex007,RAG + expert_merge,1.0,0.0,1.0,1.0,0.0,2
+ex008,RAG + expert_merge + UGFR (Ours),1.0,0.0,1.0,1.0,0.0,3
+ex008,RAG (single-pass),1.0,0.0,1.0,1.0,0.0,3
+ex008,No-RAG LLM,0.0,0.0,0.0,0.0,1.0,1
+ex008,RAG + expert_merge,1.0,0.0,1.0,1.0,0.0,3

@@ -1,0 +1,36 @@
+Title: Warfarin Sodium — U.S. Prescribing Information (DailyMed/Coumadin label)
+Primary Source: DailyMed — Warfarin sodium / COUMADIN FDA label. See links below.
+Last checked: 2025-09-28
+
+Boxed Warning (Bleeding Risk)
+-----------------------------
+• Warfarin can cause major or fatal bleeding. Regular INR monitoring is required.
+• Drugs, dietary changes, and other factors affect INR response.
+• Educate patients to report signs/symptoms of bleeding promptly.
+
+Indications (examples)
+----------------------
+• Prophylaxis and treatment of thromboembolic disorders and embolic complications from atrial fibrillation or cardiac valve replacement, and reduction in risk of systemic embolism.
+
+Contraindications (selected)
+----------------------------
+• Pregnancy (except in women with mechanical heart valves where benefits may outweigh risks under specialist care); hemorrhagic tendencies; recent or potential surgery with high bleeding risk; uncontrolled bleeding; hypersensitivity to warfarin.
+
+Drug Interactions (selected, clinically salient)
+-----------------------------------------------
+• NSAIDs (including ibuprofen) and antiplatelet agents increase bleeding risk when combined with warfarin.
+• Acetaminophen at higher doses or repeated use may raise INR; monitor more closely and use the lowest effective dose.
+• Numerous CYP2C9/1A2/3A4 inhibitors or inducers can alter INR; check label interaction tables.
+
+Patient Management Notes
+------------------------
+• Target INRs are indication‑specific (commonly 2.0–3.0 for many indications; some mechanical valves require higher targets per cardiology guidance).
+• Initiate and adjust doses based on INR response and clinical factors (age, diet, interacting drugs, liver disease).
+• Provide consistent vitamin K dietary counseling; avoid binge alcohol.
+
+References
+----------
+• DailyMed — COUMADIN (warfarin sodium): https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d
+• DailyMed — Warfarin sodium label (generic examples): https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c437507c-d308-4aac-aa5e-a54972c7fa95
+• Review on acetaminophen–warfarin interaction: https://pmc.ncbi.nlm.nih.gov/articles/PMC5524527/
+(Use the full FDA label for comprehensive warnings, dosing, and interactions.)

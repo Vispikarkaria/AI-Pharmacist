@@ -1,0 +1,28 @@
+Title: IDSA Clinical Practice Guideline — Acute Bacterial Rhinosinusitis (Adults & Children)
+Primary Source: Chow AW et al. Clin Infect Dis. 2012;54(8):e72–e112 (IDSA). DOI in source link below.
+Last checked: 2025-09-28
+
+Diagnostic Criteria for ABRS (core points)
+------------------------------------------
+• Persistent symptoms ≥10 days without improvement; OR
+• Severe symptoms/signs (high fever ≈39°C, purulent nasal discharge, facial pain) for ≥3–4 days; OR
+• “Double‑worsening” after an initial improvement of viral URI symptoms.
+
+First‑Line Antibiotic (Adults)
+------------------------------
+• Amoxicillin‑clavulanate is preferred first‑line in adults.
+• Typical adult duration: 5–7 days when there is a good clinical response.
+• Avoid macrolides for empiric therapy due to pneumococcal resistance.
+
+When to Use High‑Dose Amox‑Clav
+-------------------------------
+• High‑dose (e.g., 2 g PO BID in adults) recommended for patients with risk factors (e.g., severe infection, regions with high penicillin‑nonsusceptible S. pneumoniae prevalence, extremes of age, recent hospitalization or antibiotic use, immunocompromise).
+
+Alternatives for β‑lactam Allergy (Adults)
+------------------------------------------
+• Doxycycline is an acceptable alternative in adults with β‑lactam allergy.
+
+References
+----------
+• IDSA Guideline (2012, full text PDF): https://academic.oup.com/cid/article-pdf/54/8/e72/34135090/cis370.pdf
+(Summarized recommendations above are paraphrased from the IDSA guideline. Consult the full guideline for details.)

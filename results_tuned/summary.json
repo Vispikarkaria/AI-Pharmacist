@@ -1,0 +1,358 @@
+{
+  "by_system": [
+    {
+      "System": "No-RAG LLM",
+      "Support Ratio ↑": 0.0,
+      "Dose Acc. ↑": "0%",
+      "Citation Precision ↑": "0%",
+      "Hallucination ↓": "100%",
+      "Citation Coverage (debug)": "0%"
+    },
+    {
+      "System": "RAG (single-pass)",
+      "Support Ratio ↑": 1.0,
+      "Dose Acc. ↑": "12%",
+      "Citation Precision ↑": "100%",
+      "Hallucination ↓": "0%",
+      "Citation Coverage (debug)": "100%"
+    },
+    {
+      "System": "RAG + expert_merge",
+      "Support Ratio ↑": 1.0,
+      "Dose Acc. ↑": "12%",
+      "Citation Precision ↑": "100%",
+      "Hallucination ↓": "0%",
+      "Citation Coverage (debug)": "100%"
+    },
+    {
+      "System": "RAG + expert_merge + UGFR (Ours)",
+      "Support Ratio ↑": 1.0,
+      "Dose Acc. ↑": "12%",
+      "Citation Precision ↑": "100%",
+      "Hallucination ↓": "0%",
+      "Citation Coverage (debug)": "100%"
+    }
+  ],
+  "by_example": [
+    {
+      "id": "ex001",
+      "system": "RAG + expert_merge + UGFR (Ours)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 1.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 8
+    },
+    {
+      "id": "ex001",
+      "system": "RAG (single-pass)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 1.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 8
+    },
+    {
+      "id": "ex001",
+      "system": "No-RAG LLM",
+      "support_ratio": 0.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 0.0,
+      "citation_coverage": 0.0,
+      "hallucination_rate": 1.0,
+      "claims_n": 1
+    },
+    {
+      "id": "ex001",
+      "system": "RAG + expert_merge",
+      "support_ratio": 1.0,
+      "dose_accuracy": 1.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 8
+    },
+    {
+      "id": "ex002",
+      "system": "RAG + expert_merge + UGFR (Ours)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 6
+    },
+    {
+      "id": "ex002",
+      "system": "RAG (single-pass)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 6
+    },
+    {
+      "id": "ex002",
+      "system": "No-RAG LLM",
+      "support_ratio": 0.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 0.0,
+      "citation_coverage": 0.0,
+      "hallucination_rate": 1.0,
+      "claims_n": 1
+    },
+    {
+      "id": "ex002",
+      "system": "RAG + expert_merge",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 6
+    },
+    {
+      "id": "ex003",
+      "system": "RAG + expert_merge + UGFR (Ours)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex003",
+      "system": "RAG (single-pass)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex003",
+      "system": "No-RAG LLM",
+      "support_ratio": 0.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 0.0,
+      "citation_coverage": 0.0,
+      "hallucination_rate": 1.0,
+      "claims_n": 1
+    },
+    {
+      "id": "ex003",
+      "system": "RAG + expert_merge",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex004",
+      "system": "RAG + expert_merge + UGFR (Ours)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex004",
+      "system": "RAG (single-pass)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex004",
+      "system": "No-RAG LLM",
+      "support_ratio": 0.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 0.0,
+      "citation_coverage": 0.0,
+      "hallucination_rate": 1.0,
+      "claims_n": 1
+    },
+    {
+      "id": "ex004",
+      "system": "RAG + expert_merge",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex005",
+      "system": "RAG + expert_merge + UGFR (Ours)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 3
+    },
+    {
+      "id": "ex005",
+      "system": "RAG (single-pass)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 3
+    },
+    {
+      "id": "ex005",
+      "system": "No-RAG LLM",
+      "support_ratio": 0.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 0.0,
+      "citation_coverage": 0.0,
+      "hallucination_rate": 1.0,
+      "claims_n": 1
+    },
+    {
+      "id": "ex005",
+      "system": "RAG + expert_merge",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 3
+    },
+    {
+      "id": "ex006",
+      "system": "RAG + expert_merge + UGFR (Ours)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 6
+    },
+    {
+      "id": "ex006",
+      "system": "RAG (single-pass)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 6
+    },
+    {
+      "id": "ex006",
+      "system": "No-RAG LLM",
+      "support_ratio": 0.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 0.0,
+      "citation_coverage": 0.0,
+      "hallucination_rate": 1.0,
+      "claims_n": 1
+    },
+    {
+      "id": "ex006",
+      "system": "RAG + expert_merge",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 6
+    },
+    {
+      "id": "ex007",
+      "system": "RAG + expert_merge + UGFR (Ours)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex007",
+      "system": "RAG (single-pass)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex007",
+      "system": "No-RAG LLM",
+      "support_ratio": 0.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 0.0,
+      "citation_coverage": 0.0,
+      "hallucination_rate": 1.0,
+      "claims_n": 1
+    },
+    {
+      "id": "ex007",
+      "system": "RAG + expert_merge",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 2
+    },
+    {
+      "id": "ex008",
+      "system": "RAG + expert_merge + UGFR (Ours)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 3
+    },
+    {
+      "id": "ex008",
+      "system": "RAG (single-pass)",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 3
+    },
+    {
+      "id": "ex008",
+      "system": "No-RAG LLM",
+      "support_ratio": 0.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 0.0,
+      "citation_coverage": 0.0,
+      "hallucination_rate": 1.0,
+      "claims_n": 1
+    },
+    {
+      "id": "ex008",
+      "system": "RAG + expert_merge",
+      "support_ratio": 1.0,
+      "dose_accuracy": 0.0,
+      "citation_precision": 1.0,
+      "citation_coverage": 1.0,
+      "hallucination_rate": 0.0,
+      "claims_n": 3
+    }
+  ]
+}

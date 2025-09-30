@@ -1,0 +1,25 @@
+Title: ACCP / CHEST Antithrombotic Therapy Guidance (Selected Points relevant to Warfarin)
+Primary Sources:
+  • Antithrombotic Therapy and Prevention of Thrombosis, 9th ed. (CHEST 2012) — Evidence‑Based Management of Anticoagulant Therapy.
+  • CHEST Perioperative Management of Antithrombotic Therapy (2022 update).
+Last checked: 2025-09-28
+
+Therapeutic INR Targets (general)
+---------------------------------
+• Most VTE and nonvalvular AF indications: INR target 2.0–3.0.
+• Some mechanical prosthetic heart valves: higher targets may be required per cardiology/valve‑specific guidance.
+
+Analgesic Choice in Patients on Warfarin
+----------------------------------------
+• Prefer acetaminophen (at the lowest effective dose, with closer INR monitoring if repeated/high doses) over NSAIDs, which raise bleeding risk.
+
+Perioperative Management (high level)
+-------------------------------------
+• For many patients at low‑to‑moderate thromboembolic risk, avoid routine heparin “bridging” when interrupting warfarin for elective procedures; individualize decisions by risk stratification and procedure bleeding risk.
+• Resume warfarin post‑procedure when hemostasis is secured; timing and bridging depend on risk category.
+
+References
+----------
+• CHEST guideline (2012 Evidence‑Based Management of Anticoagulant Therapy): https://www.jvsmedicscorner.com/Medicine_files/ACCP%20thrombosis%209th%20ed%20Evidence-Based%20Management%20of%20Anticoagulant%20Therapy.pdf
+• CHEST Perioperative Management of Antithrombotic Therapy (2022): https://www.chestnet.org/guidelines-and-topic-collections/guidelines/pulmonary-vascular/perioperative-management-of-antithrombotic-therapy
+(Consult full CHEST guidelines and local protocols for detailed recommendations and updates.)

@@ -1,0 +1,40 @@
+Title: DailyMed — Amoxicillin (capsules)
+Source: DailyMed (FDA label) — see links below
+Last checked: 2025-09-28
+
+Scope
+-----
+Concise, label-grounded notes for amoxicillin capsules to support retrieval/evaluation.
+Use with clinical judgment and full label when prescribing.
+
+Key Indications (examples)
+--------------------------
+• ENT, lower respiratory, skin/soft tissue, genitourinary infections caused by susceptible (β‑lactamase–negative) organisms.
+• Not active against β‑lactamase–producing strains unless combined with clavulanate.
+
+Adult Dosing (general label patterns)
+-------------------------------------
+• Typical oral dosing appears as every 8 hours (q8h) or every 12 hours (q12h) depending on product strength and infection severity.
+• Example label patterns: 500 mg q8h or 875 mg q12h for many adult bacterial infections (exact regimen depends on indication and product).
+• For H. pylori combination regimens, higher amoxicillin doses are paired with clarithromycin and a PPI per label.
+• Counsel to complete the full course; antibacterial drugs treat bacterial, not viral, infections.
+
+Precautions & Contraindications
+--------------------------------
+• Contraindicated in patients with a history of hypersensitivity to amoxicillin, penicillins, or any component.
+• Use caution in renal impairment; dose selection should consider decreased renal function in older adults.
+• Common adverse reactions: GI upset, rash; serious but rare reactions include anaphylaxis and severe cutaneous reactions.
+
+Patient Counseling (label highlights)
+-------------------------------------
+• May be taken q8h or q12h depending on dose prescribed.
+• Take exactly as directed even if symptoms improve early.
+• Report signs of allergic reaction (e.g., hives, facial swelling) immediately.
+
+References (DailyMed)
+---------------------
+• Amoxicillin capsule label (example set IDs; content broadly consistent across manufacturers):
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8990a6-f3b6-478f-acbe-eda961b6da4b
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fb026d7-065b-4d0c-823b-45ddef8706a7
+Notes: See the full FDA label for indication‑specific regimens and complete safety information.

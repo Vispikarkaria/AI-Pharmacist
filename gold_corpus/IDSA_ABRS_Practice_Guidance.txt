@@ -1,0 +1,7 @@
+Title: IDSA ABRS Practice Guidance (Paraphrased)
+Summary:
+  - In adults with acute bacterial rhinosinusitis (ABRS), amoxicillin-clavulanate is recommended as first-line therapy.
+  - Typical dosing: 500/125 mg orally every 8 hours (TID) or 875/125 mg orally every 12 hours (BID).
+  - High-dose 2000/125 mg BID may be preferred in severe illness or with risk factors for resistant Streptococcus pneumoniae.
+  - Doxycycline can be used for β-lactam allergy in adults.
+  - Usual duration: 5–7 days for uncomplicated adult ABRS.
