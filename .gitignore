@@ -1,0 +1,13 @@
+# Local virtual environments
+.venv/
+
+# Generated vector store artifacts (too large for git)
+vector_store/
+
+# Streamlit cache
+.streamlit/
+
+# Python caches
+__pycache__/
+*.pyc
+
